@@ -1,0 +1,718 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#21132e">
+
+<title>Ahmed & Walaa | Our Anniversary 💜</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #21132e;
+  --bg2: #301d3d;
+  --purple: #8c629e;
+  --gold: #d8b878;
+  --light: #f7eaf8;
+  --muted: #c6b2ce;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--light);
+  font-family: 'Cairo', sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 20%, #71437c44, transparent 35%),
+    radial-gradient(circle at 85% 70%, #b28b5522, transparent 35%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+button { font-family: inherit; cursor: pointer; }
+
+.gold { color: var(--gold); }
+
+.english {
+  font-family: 'Playfair Display', serif;
+  direction: ltr;
+}
+
+/* INTRO */
+
+.intro {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+  position: relative;
+}
+
+.small-label {
+  color: var(--gold);
+  letter-spacing: 5px;
+  font-size: 11px;
+  margin-bottom: 28px;
+}
+
+.ring {
+  font-size: 68px;
+  animation: float 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 20px #d8b87866);
+}
+
+.intro h1 {
+  font-size: clamp(36px, 9vw, 68px);
+  font-weight: 500;
+  margin: 15px 0;
+}
+
+.intro h1 span { color: var(--gold); }
+
+.subtitle {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 2;
+}
+
+.anniversary {
+  margin-top: 28px;
+  border: 1px solid #d8b87888;
+  border-radius: 50px;
+  padding: 10px 25px;
+  color: var(--gold);
+  font-size: 14px;
+}
+
+.main-btn {
+  margin-top: 35px;
+  background: linear-gradient(135deg, #e4c990, #b78c4c);
+  color: #28192d;
+  border: none;
+  padding: 14px 35px;
+  border-radius: 40px;
+  font-size: 15px;
+  font-weight: 800;
+  transition: .3s;
+  box-shadow: 0 5px 25px #d8b87833;
+}
+
+.main-btn:hover { transform: translateY(-4px); }
+
+.scroll {
+  position: absolute;
+  bottom: 25px;
+  color: var(--muted);
+  font-size: 12px;
+  animation: float 2s infinite;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 85px 20px;
+  max-width: 950px;
+  margin: auto;
+  text-align: center;
+}
+
+.section-label {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 12px;
+  direction: ltr;
+}
+
+section h2 {
+  font-size: 29px;
+  margin-bottom: 18px;
+}
+
+.description {
+  color: var(--muted);
+  line-height: 2.2;
+  font-size: 14px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.line {
+  width: 65px;
+  height: 2px;
+  background: var(--gold);
+  margin: 25px auto;
+}
+
+/* COUNTER */
+
+.counter-box {
+  margin-top: 35px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.counter-item {
+  padding: 25px 8px;
+  background: linear-gradient(145deg, #392344, #281a34);
+  border: 1px solid #d8b87844;
+  border-radius: 16px;
+}
+
+.counter-item strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  color: var(--gold);
+  font-size: clamp(23px, 5vw, 38px);
+}
+
+.counter-item span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* STORY */
+
+.story-card {
+  margin-top: 35px;
+  padding: 30px 22px;
+  border: 1px solid #d8b87855;
+  border-radius: 20px;
+  background: #ffffff08;
+  text-align: right;
+  position: relative;
+}
+
+.story-card h3 {
+  color: var(--gold);
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.story-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2.2;
+}
+
+/* GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.photo {
+  aspect-ratio: 4 / 5;
+  border: 1px solid #d8b87866;
+  border-radius: 15px;
+  overflow: hidden;
+  background: linear-gradient(145deg, #593b62, #26172f);
+  position: relative;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--gold);
+}
+
+.photo-placeholder span { font-size: 35px; }
+
+.photo-placeholder small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* LETTER */
+
+.letter-box {
+  margin: 35px auto 0;
+  max-width: 620px;
+  background: linear-gradient(145deg, #3b2647, #281832);
+  border: 1px solid #d8b87866;
+  border-radius: 20px;
+  padding: 35px 22px;
+}
+
+.letter-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.letter-content {
+  display: none;
+  color: var(--light);
+  line-height: 2.5;
+  font-size: 15px;
+  text-align: right;
+  margin-top: 25px;
+  white-space: pre-line;
+  animation: appear 1s;
+}
+
+.letter-content.show { display: block; }
+
+/* FINAL */
+
+.final-section {
+  min-height: 65vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.big-heart {
+  font-size: 75px;
+  animation: heartbeat 1.5s infinite;
+}
+
+.final-section h2 {
+  margin-top: 25px;
+  color: var(--gold);
+  font-size: 30px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  color: var(--muted);
+  font-size: 12px;
+  border-top: 1px solid #d8b87833;
+}
+
+footer span { color: var(--gold); }
+
+/* FLOATING HEARTS */
+
+.floating-heart {
+  position: fixed;
+  bottom: -30px;
+  color: #d8b878;
+  opacity: .6;
+  pointer-events: none;
+  animation: rise linear forwards;
+  z-index: 10;
+}
+
+@keyframes rise {
+  to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes float {
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.18); }
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width: 500px) {
+  section { padding: 65px 18px; }
+  .counter-box { gap: 7px; }
+  .counter-item { padding: 18px 4px; }
+  .counter-item span { font-size: 10px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<div class="intro" id="home">
+
+  <div class="small-label english">
+    OUR LOVE STORY
+  </div>
+
+  <div class="ring">💍</div>
+
+  <h1 class="english">
+    Ahmed <span>&</span> Walaa
+  </h1>
+
+  <p class="subtitle">
+    حكاية بدأت بحب... ولسه أجمل فصولها جاية 💜
+  </p>
+
+  <div class="anniversary">
+    ✨ Our First Engagement Anniversary ✨
+  </div>
+
+  <button class="main-btn" onclick="openStory()">
+    افتحي مفاجأتك يا ولاء 💜
+  </button>
+
+  <div class="scroll">Scroll to explore ↓</div>
+</div>
+
+<!-- COUNTDOWN -->
+
+<section id="counter">
+
+  <div class="section-label">OUR SPECIAL DAY</div>
+
+  <h2>سنة من أجمل الذكريات 💜</h2>
+
+  <div class="description">
+    من يوم 15 ديسمبر 2025 بدأت حكاية جديدة...
+    والنهارده بنحتفل بأول سنة من حكايتنا.
+  </div>
+
+  <div class="line"></div>
+
+  <div class="counter-box">
+
+    <div class="counter-item">
+      <strong id="years">1</strong>
+      <span>سنة</span>
+    </div>
+
+    <div class="counter-item">
+      <strong id="days">0</strong>
+      <span>يوم</span>
+    </div>
+
+    <div class="counter-item">
+      <strong id="hours">0</strong>
+      <span>ساعة</span>
+    </div>
+
+    <div class="counter-item">
+      <strong id="minutes">0</strong>
+      <span>دقيقة</span>
+    </div>
+
+  </div>
+
+  <p class="description" style="margin-top:20px">
+    وكل ثانية جاية هتكون ذكرى جديدة لينا 💜
+  </p>
+
+</section>
+
+<!-- STORY -->
+
+<section id="story">
+
+  <div class="section-label">HOW IT STARTED</div>
+
+  <h2>حكايتنا بدأت من هنا</h2>
+
+  <div class="line"></div>
+
+  <div class="story-card">
+
+    <h3>💍 15 December 2025</h3>
+
+    <p>
+      في اليوم ده مكنش مجرد يوم عادي...
+      ده كان اليوم اللي بدأنا فيه أول خطوة في طريقنا سوا.
+
+      <br><br>
+
+      يوم اتجمعت فيه الفرحة والأمل والحب،
+      وبقينا مش بس شخصين بيحبوا بعض،
+      بقينا بنحلم بمستقبل واحد.
+
+      <br><br>
+
+      ومن اليوم ده، كل لحظة بينا بقت جزء من حكاية
+      نفسي تفضل مكملة العمر كله.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+  <div class="section-label">OUR MEMORIES</div>
+
+  <h2>لحظات مش هننساها 📸</h2>
+
+  <div class="description">
+    كل صورة بتحكي حكاية، وكل ذكرى ليها مكان في قلبي.
+  </div>
+
+  <div class="gallery">
+
+    <!-- استبدل الصور بصوركم -->
+
+    <div class="photo">
+      <img src="photo1.jpg" alt="Our Memory"
+      onerror="this.style.display='none'">
+      <div class="photo-placeholder">
+        <span>📷</span>
+        <small>Our First Memory</small>
+      </div>
+    </div>
+
+    <div class="photo">
+      <img src="photo2.jpg" alt="Our Memory"
+      onerror="this.style.display='none'">
+      <div class="photo-placeholder">
+        <span>💜</span>
+        <small>Beautiful Moments</small>
+      </div>
+    </div>
+
+    <div class="photo">
+      <img src="photo3.jpg" alt="Our Memory"
+      onerror="this.style.display='none'">
+      <div class="photo-placeholder">
+        <span>🌹</span>
+        <small>Forever Together</small>
+      </div>
+    </div>
+
+    <div class="photo">
+      <img src="photo4.jpg" alt="Our Memory"
+      onerror="this.style.display='none'">
+      <div class="photo-placeholder">
+        <span>✨</span>
+        <small>Our Happy Place</small>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- LOVE LETTER -->
+
+<section id="letter">
+
+  <div class="section-label">A LETTER FOR YOU</div>
+
+  <h2>رسالة مخصوص ليكي يا ولاء 💌</h2>
+
+  <div class="letter-box">
+
+    <div class="letter-icon">💌</div>
+
+    <p class="description">
+      في كلام كتير جوايا يمكن مش بعرف أقوله...
+      بس النهارده عايزك تسمعيه.
+    </p>
+
+    <button class="main-btn" onclick="revealLetter()" id="letterBtn">
+      افتحي رسالتي ليكي💜
+    </button>
+
+    <div class="letter-content" id="letterContent">
+
+ولاء حبيبتي 💜
+
+عدت سنة من يوم ما بقينا لبعض،
+سنة فيها ضحك وفرحة وذكريات ولحظات عمرها ما هتتنسي.
+
+يمكن أنا مش دايمًا بعرف أعبر عن اللي جوايا،
+وممكن ساعات كلامي ميكونش كفاية،
+بس عايزك تعرفي إن وجودك في حياتي فرق معايا كتير.
+
+أنا مش بحتفل بس بمرور سنة على خطوبتنا،
+أنا بحتفل بأني اخترت الإنسانة اللي نفسي أكمل معاها كل السنين الجاية.
+
+نفسي أفضل أشوف ضحكتك،
+وأكون سبب في فرحتك،
+وأشاركك كل تفاصيل حياتنا،
+الحلوة منها والصعبة.
+
+لسه قدامنا أيام كتير،
+وأحلام كتير،
+وذكريات أكتر.
+
+ووعد مني إني أفضل أحاول كل يوم
+أخليكي مبسوطة وفخورة إننا اخترنا بعض.
+
+بحبك يا ولاء،
+وكل سنة وإنتي حبيبتي ونصيبي وأجمل اختيار في حياتي.
+
+                  أحمد 💜
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FINAL -->
+
+<section class="final-section">
+
+  <div class="big-heart">💜</div>
+
+  <h2 class="english">Forever & Always</h2>
+
+  <p class="description">
+    سنة عدت... ولسه العمر كله مستنينا.
+    <br>
+    من أول خطوة لآخر العمر، إيدك في إيدي.
+  </p>
+
+  <div class="line"></div>
+
+  <div class="english gold" style="font-size:25px">
+    Ahmed & Walaa
+  </div>
+
+  <p class="description" style="margin-top:15px">
+    15 • 12 • 2025
+  </p>
+
+  <button class="main-btn" onclick="celebrate()">
+    احتفلي معايا 🎉
+  </button>
+
+</section>
+
+<footer>
+  Made with <span>💜</span> by Ahmed
+  <br><br>
+  Our story has no ending... 💍
+</footer>
+
+<script>
+
+// تاريخ الخطوبة
+const engagementDate = new Date(2025, 11, 15, 0, 0, 0);
+
+function updateCounter() {
+
+  const now = new Date();
+
+  let years = now.getFullYear() - engagementDate.getFullYear();
+
+  let anniversary = new Date(
+    engagementDate.getFullYear() + years,
+    engagementDate.getMonth(),
+    engagementDate.getDate()
+  );
+
+  if (now < anniversary) years--;
+
+  const total = now - engagementDate;
+
+  const daysTotal = Math.floor(total / 86400000);
+  const hours = Math.floor((total / 3600000) % 24);
+  const minutes = Math.floor((total / 60000) % 60);
+
+  document.getElementById("years").textContent =
+    Math.max(0, years);
+
+  document.getElementById("days").textContent =
+    daysTotal;
+
+  document.getElementById("hours").textContent =
+    hours;
+
+  document.getElementById("minutes").textContent =
+    minutes;
+}
+
+updateCounter();
+setInterval(updateCounter, 1000);
+
+// Open story
+function openStory() {
+  document.getElementById("counter").scrollIntoView({
+    behavior: "smooth"
+  });
+
+  celebrate();
+}
+
+// Reveal letter
+function revealLetter() {
+
+  const letter = document.getElementById("letterContent");
+  const btn = document.getElementById("letterBtn");
+
+  letter.classList.add("show");
+  btn.style.display = "none";
+
+  letter.scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+
+  celebrate();
+}
+
+// Floating hearts
+function createHeart() {
+
+  const heart = document.createElement("div");
+
+  heart.className = "floating-heart";
+
+  const hearts = ["💜", "♡", "✨", "♥", "🌸"];
+
+  heart.innerHTML =
+    hearts[Math.floor(Math.random() * hearts.length)];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 800);
+
+// Celebration
+function celebrate() {
+
+  for (let i = 0; i < 30; i++) {
+    setTimeout(createHeart, i * 100);
+  }
+}
+
+</script>
+
+</body>
+</html>
